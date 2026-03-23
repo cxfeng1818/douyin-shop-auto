@@ -52,7 +52,25 @@ public class AutoService extends AccessibilityService {
     }
     
     private void sendToServer(String paymentLink) {
-        // TODO: 通过WebSocket发送到服务端
+        new Thread(() -> {
+            try {
+                java.net.URL url = new java.net.URL("http://43.162.112.203:5000/payment");
+                java.net.HttpURLConnection conn = (java.net.HttpURLConnection) url.openConnection();
+                conn.setRequestMethod("POST");
+                conn.setRequestProperty("Content-Type", "application/json");
+                conn.setDoOutput(true);
+                
+                String json = "{\"url\":\"" + paymentLink.replace("\"", "\\\"") + "\"}";
+                java.io.OutputStream os = conn.getOutputStream();
+                os.write(json.getBytes());
+                os.flush();
+                os.close();
+                
+                conn.getResponseCode();
+            } catch (Exception e) {
+                e.printStackTrace();
+            }
+        }).start();
     }
     
     @Override
