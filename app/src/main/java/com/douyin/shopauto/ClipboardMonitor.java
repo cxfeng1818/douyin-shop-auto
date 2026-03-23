@@ -1,4 +1,4 @@
-package com.douyin.auto;
+package com.douyin.shopauto;
 
 import android.content.ClipboardManager;
 import android.content.Context;

@@ -3,11 +3,11 @@ plugins {
 }
 
 android {
-    namespace 'com.douyin.auto'
+    namespace 'com.douyin.shopauto'
     compileSdk 33
     
     defaultConfig {
-        applicationId "com.douyin.auto"
+        applicationId "com.douyin.shopauto"
         minSdk 24
         targetSdk 33
         versionCode 1

@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    package="com.douyin.auto">
+    package="com.douyin.shopauto">
 
     <uses-permission android:name="android.permission.INTERNET" />
 
     <application
-        android:label="抖音自动下单"
+        android:label="抖音商城自动下单"
         android:allowBackup="false">
         
         <activity

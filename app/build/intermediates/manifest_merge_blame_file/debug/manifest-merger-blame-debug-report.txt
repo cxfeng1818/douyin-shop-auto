@@ -1,0 +1,58 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.douyin.shopauto"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="33" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->/Users/keane/.openclaw/workspace/douyin-shop-auto/app/src/main/AndroidManifest.xml:5:5-67
+11-->/Users/keane/.openclaw/workspace/douyin-shop-auto/app/src/main/AndroidManifest.xml:5:22-64
+12
+13    <application
+13-->/Users/keane/.openclaw/workspace/douyin-shop-auto/app/src/main/AndroidManifest.xml:7:5-28:19
+14        android:allowBackup="false"
+14-->/Users/keane/.openclaw/workspace/douyin-shop-auto/app/src/main/AndroidManifest.xml:9:9-36
+15        android:debuggable="true"
+16        android:extractNativeLibs="false"
+17        android:label="抖音商城自动下单" >
+17-->/Users/keane/.openclaw/workspace/douyin-shop-auto/app/src/main/AndroidManifest.xml:8:9-33
+18        <activity
+18-->/Users/keane/.openclaw/workspace/douyin-shop-auto/app/src/main/AndroidManifest.xml:11:9-18:20
+19            android:name="com.douyin.shopauto.MainActivity"
+19-->/Users/keane/.openclaw/workspace/douyin-shop-auto/app/src/main/AndroidManifest.xml:12:13-41
+20            android:exported="true" >
+20-->/Users/keane/.openclaw/workspace/douyin-shop-auto/app/src/main/AndroidManifest.xml:13:13-36
+21            <intent-filter>
+21-->/Users/keane/.openclaw/workspace/douyin-shop-auto/app/src/main/AndroidManifest.xml:14:13-17:29
+22                <action android:name="android.intent.action.MAIN" />
+22-->/Users/keane/.openclaw/workspace/douyin-shop-auto/app/src/main/AndroidManifest.xml:15:17-69
+22-->/Users/keane/.openclaw/workspace/douyin-shop-auto/app/src/main/AndroidManifest.xml:15:25-66
+23
+24                <category android:name="android.intent.category.LAUNCHER" />
+24-->/Users/keane/.openclaw/workspace/douyin-shop-auto/app/src/main/AndroidManifest.xml:16:17-77
+24-->/Users/keane/.openclaw/workspace/douyin-shop-auto/app/src/main/AndroidManifest.xml:16:27-74
+25            </intent-filter>
+26        </activity>
+27
+28        <service
+28-->/Users/keane/.openclaw/workspace/douyin-shop-auto/app/src/main/AndroidManifest.xml:20:9-27:19
+29            android:name="com.douyin.shopauto.AutoService"
+29-->/Users/keane/.openclaw/workspace/douyin-shop-auto/app/src/main/AndroidManifest.xml:21:13-40
+30            android:exported="true"
+30-->/Users/keane/.openclaw/workspace/douyin-shop-auto/app/src/main/AndroidManifest.xml:23:13-36
+31            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE" >
+31-->/Users/keane/.openclaw/workspace/douyin-shop-auto/app/src/main/AndroidManifest.xml:22:13-79
+32            <intent-filter>
+32-->/Users/keane/.openclaw/workspace/douyin-shop-auto/app/src/main/AndroidManifest.xml:24:13-26:29
+33                <action android:name="android.accessibilityservice.AccessibilityService" />
+33-->/Users/keane/.openclaw/workspace/douyin-shop-auto/app/src/main/AndroidManifest.xml:25:17-92
+33-->/Users/keane/.openclaw/workspace/douyin-shop-auto/app/src/main/AndroidManifest.xml:25:25-89
+34            </intent-filter>
+35        </service>
+36    </application>
+37
+38</manifest>

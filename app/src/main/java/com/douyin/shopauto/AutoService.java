@@ -1,4 +1,4 @@
-package com.douyin.auto;
+package com.douyin.shopauto;
 
 import android.accessibilityservice.AccessibilityService;
 import android.view.accessibility.AccessibilityEvent;
@@ -25,6 +25,21 @@ public class AutoService extends AccessibilityService {
         // 查找购买按钮
         findAndClickButton(rootNode, "立即购买");
         findAndClickButton(rootNode, "提交订单");
+        
+        // 提取支付链接
+        extractPaymentLink(rootNode);
+    }
+    
+    private void extractPaymentLink(AccessibilityNodeInfo node) {
+        if (node.getText() != null) {
+            String text = node.getText().toString();
+            if (text.startsWith("alipay://") || text.startsWith("https://qr.alipay.com")) {
+                sendToServer(text);
+            }
+        }
+        for (int i = 0; i < node.getChildCount(); i++) {
+            extractPaymentLink(node.getChild(i));
+        }
     }
     
     private void findAndClickButton(AccessibilityNodeInfo node, String text) {
